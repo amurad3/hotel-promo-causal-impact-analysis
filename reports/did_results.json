@@ -1,0 +1,29 @@
+{
+  "main_did": {
+    "label": "Main DiD",
+    "estimate": 8.47,
+    "std_error": 0.59,
+    "ci_low": 7.31,
+    "ci_high": 9.64,
+    "p_value": 0.0,
+    "n_obs": 4320
+  },
+  "parallel_pre_trends_check": {
+    "pre_trend_coef": 0.0034,
+    "p_value": 0.4436
+  },
+  "placebo_test": {
+    "label": "Placebo (fake treatment date 2025-09-17)",
+    "estimate": 0.08,
+    "std_error": 0.29,
+    "ci_low": -0.5,
+    "ci_high": 0.66,
+    "p_value": 0.7859,
+    "n_obs": 2160,
+    "placebo_date": "2025-09-17"
+  },
+  "true_simulated_lift_pct": 0.08,
+  "baseline_pre_period_revpar": 103.2,
+  "pct_of_true_effect_recovered": 102.6,
+  "data_source": "postgres"
+}

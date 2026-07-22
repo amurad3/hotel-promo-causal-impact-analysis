@@ -1,0 +1,11 @@
+# Core data tooling
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+
+# Difference-in-differences regression (OLS with cluster-robust SEs)
+statsmodels>=0.14
+
+# PostgreSQL loader (python/load_to_postgres.py)
+psycopg2-binary>=2.9
+SQLAlchemy>=2.0

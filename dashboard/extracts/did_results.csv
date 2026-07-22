@@ -1,0 +1,6 @@
+metric,value,p_value,ci_low,ci_high
+Main DiD estimate ($ RevPAR),8.47,0.0,7.31,9.64
+Parallel pre-trends check (coef/day),0.0034,0.4436,,
+Placebo test estimate ($ RevPAR),0.08,0.7859,-0.5,0.66
+True simulated lift (%),8.0,,,
+Pct of true effect recovered,102.6,,,
